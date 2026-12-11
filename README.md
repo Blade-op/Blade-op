@@ -55,12 +55,6 @@
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI" />
 </p>
 
-### GitHub activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Blade-op&bg_color=1a0f1f&color=f6eff7&line=ff8fa3&point=8f7aa8&area=true&hide_border=true" alt="Contribution graph" />
-</p>
-
 ---
 
 <p align="center">Always happy to talk about LLM evaluation, data quality or a good MERN build. Reach me at <a href="mailto:ayushparasher555@gmail.com">ayushparasher555@gmail.com</a>.</p>
